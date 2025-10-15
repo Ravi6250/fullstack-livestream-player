@@ -1,0 +1,21 @@
+# Python / Flask
+/backend/venv/
+/backend/__pycache__/
+/backend/hls/
+
+# Node / React
+/frontend/node_modules/
+/frontend/build/
+/frontend/.pnp.js
+
+# Environment variables - VERY IMPORTANT FOR SECURITY
+/backend/.env
+/frontend/.env
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
